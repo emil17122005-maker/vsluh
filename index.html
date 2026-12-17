@@ -10,6 +10,7 @@
 <meta property="og:type" content="website">
 <meta name="claude:search" content="Сайт-база знаний по SMM для российского рынка: 17 разделов от стратегии, бренда и контента до видео, рекламы и маркировки, чат-ботов, аналитики, практикума и карьеры. Читатель выбирает раздел или маршрут обучения, ищет материалы и проходит тест «Нужно ли маркировать». Ярко-синяя обложка с фото девушки с телефоном и уведомлением, лаймовые акценты, белые карточки, статьи со ссылками на версии в Telegram, VK и клипах.">
 <meta name="claude:search" content="Сайт-база знаний по SMM для российского рынка: 17 разделов от стратегии, бренда и контента до видео, рекламы и маркировки, чат-ботов, аналитики, практикума и карьеры. Читатель выбирает раздел или маршрут обучения, ищет материалы и проходит тест «Нужно ли маркировать». Ярко-синяя обложка с фото девушки с телефоном и уведомлением, лаймовые акценты, белые карточки, статьи со ссылками на версии в Telegram, VK и клипах.">
+<meta name="claude:search" content="Сайт-база знаний по SMM для российского рынка: 17 разделов от стратегии, бренда и контента до видео, рекламы и маркировки, чат-ботов, аналитики, практикума и карьеры. Читатель выбирает раздел или маршрут обучения, ищет материалы и проходит тест «Нужно ли маркировать». Ярко-синяя обложка с фото девушки с телефоном и уведомлением, лаймовые акценты, белые карточки, статьи со ссылками на версии в Telegram, VK и клипах.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -47,17 +48,18 @@ nav a:hover,nav a[aria-current]{background:rgba(255,255,255,.16)}
 @media(max-width:760px){header .wrap{min-height:56px;gap:8px}.cta{display:none}nav{justify-content:flex-end;overflow:visible}nav a[href="#home"]{display:none}nav a{padding:8px 12px;font-size:15px}}
 @media(max-width:350px){.logo{font-size:14px}nav a{padding:8px 9px;font-size:14px}}
 
-.hero{background:var(--blue);color:#fff;overflow:hidden}
+.hero{background:var(--blue);color:#fff;overflow-x:clip}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:end;padding-top:clamp(28px,4vw,56px)}
 .hero .txt{padding-bottom:clamp(28px,4vw,56px);container-type:inline-size}
 .lead{font-size:clamp(16px,1.5vw,18px);color:#dcdcff;max-width:32em}
-.search{margin-top:24px;max-width:520px}
+.search{margin-top:24px;max-width:520px;position:relative;z-index:30}
 .hcta{display:none}
 @media(max-width:760px){.hcta{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:22px;min-height:56px;padding:0 22px;border-radius:999px;background:var(--lime);color:var(--graph);text-decoration:none;font-weight:800;font-size:17px;box-shadow:0 8px 24px rgba(0,0,0,.18)}.hcta span{font-weight:600;font-size:14px;opacity:.75}.hcta:active{transform:scale(.98)}.search{margin-top:14px}}
 @media(max-width:760px){.hcta{white-space:nowrap}.hcta em{font-style:normal}}
 @media(max-width:380px){.hcta em{display:none}.hcta span{font-size:20px;opacity:1}}
 .search input{width:100%;height:54px;border-radius:999px;border:0;padding:0 22px;font-size:16px;background:#fff;color:#15151c}
-.hits{margin-top:10px;max-width:520px;background:#fff;color:#15151c;border-radius:20px;overflow:hidden}
+.hits{position:absolute;left:0;right:0;top:calc(100% + 8px);background:#fff;color:#15151c;border-radius:20px;overflow:hidden;box-shadow:0 18px 48px rgba(10,10,40,.28)}
+.hits[hidden]{display:none}
 .hits a{display:block;padding:12px 20px;text-decoration:none;border-top:1px solid #e4e4ec}
 .hits a:first-child{border-top:0}.hits a:hover{background:#f1ffc4}
 .hits small{color:#4f4f5e;display:block}
@@ -6920,8 +6922,7 @@ function home(){
    <h1>SMM для российского <span class="pill">рынка</span></h1>
    <p class="lead">От первого поста до стратегии: контент, видео, реклама и маркировка, чат-боты, аналитика и разборы кейсов. К каждому тексту — версии в Telegram, VK, MAX и клипах.</p>
    <a class="hcta" href="#routes">Начать обучение<span><em>Выбрать маршрут </em>→</span></a>
-   <div class="search"><input id="q" type="search" placeholder="Найти: erid, контент-план…" aria-label="Поиск по материалам" autocomplete="off"></div>
-   <div id="hits"></div>
+   <div class="search"><input id="q" type="search" placeholder="Найти: erid, контент-план…" aria-label="Поиск по материалам" autocomplete="off"><div id="hits"></div></div>
    <div class="chips"><a href="#m-is-ad">Что считается рекламой</a><a href="#m-marking">Маркировка пошагово</a><a href="#m-audience">Анализ ЦА</a><a href="#m-competitors">Анализ конкурентов</a></div>
   </div>
   <div class="pic">
@@ -7038,12 +7039,15 @@ function drawEr(){
 function drawHits(){
  const box=$('#hits'); if(!box) return;
  const q=st.q.trim().toLowerCase();
- if(q.length<2){box.innerHTML='';box.className='';return}
- const out=[];
- S.forEach(s=>s.m.forEach(m=>{if((m[0]+' '+s.t).toLowerCase().includes(q))out.push([m,s])}));
- Object.entries(A).forEach(([k,a])=>{if(a.body.toLowerCase().includes(q)&&!out.some(o=>o[0][3]===k))out.push([sec(a.sec).m.find(m=>m[3]===k),sec(a.sec)])});
- box.className='hits';
- box.innerHTML=out.length?out.slice(0,8).map(([m,s])=>`<a href="${m[3]?'#m-'+m[3]:'#s-'+s.id}">${m[0]}<small>${s.t} · ${KD[m[2]]} · ${m[3]?'готово':'в плане'}</small></a>`).join(''):`<a href="#s-ads">Ничего не нашлось<small>Попробуйте другое слово. Всего материалов: ${total}</small></a>`;
+ if(q.length<2){box.innerHTML='';box.className='';box.hidden=true;return}
+ const out=[],seen=new Set();
+ const add=(m,s,w)=>{const k=m[3]||m[0];if(seen.has(k))return;seen.add(k);out.push([m,s,w])};
+ S.forEach(s=>s.m.forEach(m=>{const t=m[0].toLowerCase();if(t.startsWith(q)||t.split(/[\s«»(:,.—-]+/).some(w=>w.startsWith(q)))add(m,s,0);else if(t.includes(q))add(m,s,1)}));
+ S.forEach(s=>s.m.forEach(m=>{if(s.t.toLowerCase().includes(q))add(m,s,2)}));
+ Object.entries(A).map(([k,a])=>[k,a,(a.t+' '+a.lead+' '+a.body).toLowerCase().split(q).length-1]).filter(x=>x[2]).sort((x,y)=>y[2]-x[2]).forEach(([k,a,c])=>{const m=sec(a.sec).m.find(m=>m[3]===k);m&&add(m,sec(a.sec),3)});
+ out.sort((a,b)=>a[2]-b[2]);
+ box.className='hits';box.hidden=false;
+ box.innerHTML=out.length?out.slice(0,4).map(([m,s])=>`<a href="${m[3]?'#m-'+m[3]:'#s-'+s.id}">${m[0]}<small>${s.t} · ${KD[m[2]]}</small></a>`).join(''):`<a href="#s-ads">Ничего не нашлось<small>Попробуйте другое слово. Всего материалов: ${total}</small></a>`;
 }
 
 function render(){
@@ -7060,7 +7064,7 @@ function render(){
  if(h==='routes'){const r=$('#routes');r&&r.scrollIntoView()}
 }
 
-document.addEventListener('click',e=>{
+document.addEventListener('click',e=>{const hb=$('#hits');if(hb&&!e.target.closest('.search'))hb.hidden=true;
  const b=e.target.closest('[data-q]');
  if(b){st.ans[+b.dataset.q]=+b.dataset.v;drawTest();snap();return}
  if(e.target.id==='treset'){st.ans=[];drawTest();snap()}
@@ -7084,6 +7088,8 @@ if(window.claude&&claude.use)claude.use("downloads").then(d=>{dl=d}).catch(()=>{
 document.addEventListener("click",e=>{const a=e.target.closest("a[download]");if(!a||!dl)return;e.preventDefault();
 const name=a.getAttribute("download")||a.getAttribute("href").split("/").pop();
 fetch(a.getAttribute("href")).then(r=>r.blob()).then(b=>dl.save({filename:name,data:b})).catch(err=>{if(err&&err.code&&err.code!=="declined")alert("Не удалось сохранить файл: "+(err.message||err.code))});});})();
+document.addEventListener('focusin',e=>{if(e.target.id==='q')drawHits()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){const hb=$('#hits');if(hb)hb.hidden=true}});
 </script>
 </body>
 </html>
