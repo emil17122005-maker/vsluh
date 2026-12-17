@@ -11,6 +11,7 @@
 <meta name="claude:search" content="Сайт-база знаний по SMM для российского рынка: 17 разделов от стратегии, бренда и контента до видео, рекламы и маркировки, чат-ботов, аналитики, практикума и карьеры. Читатель выбирает раздел или маршрут обучения, ищет материалы и проходит тест «Нужно ли маркировать». Ярко-синяя обложка с фото девушки с телефоном и уведомлением, лаймовые акценты, белые карточки, статьи со ссылками на версии в Telegram, VK и клипах.">
 <meta name="claude:search" content="Сайт-база знаний по SMM для российского рынка: 17 разделов от стратегии, бренда и контента до видео, рекламы и маркировки, чат-ботов, аналитики, практикума и карьеры. Читатель выбирает раздел или маршрут обучения, ищет материалы и проходит тест «Нужно ли маркировать». Ярко-синяя обложка с фото девушки с телефоном и уведомлением, лаймовые акценты, белые карточки, статьи со ссылками на версии в Telegram, VK и клипах.">
 <meta name="claude:search" content="Сайт-база знаний по SMM для российского рынка: 17 разделов от стратегии, бренда и контента до видео, рекламы и маркировки, чат-ботов, аналитики, практикума и карьеры. Читатель выбирает раздел или маршрут обучения, ищет материалы и проходит тест «Нужно ли маркировать». Ярко-синяя обложка с фото девушки с телефоном и уведомлением, лаймовые акценты, белые карточки, статьи со ссылками на версии в Telegram, VK и клипах.">
+<meta name="claude:search" content="Сайт-база знаний по SMM для российского рынка: 17 разделов от стратегии, бренда и контента до видео, рекламы и маркировки, чат-ботов, аналитики, практикума и карьеры. Читатель выбирает раздел или маршрут обучения, ищет материалы и проходит тест «Нужно ли маркировать». Ярко-синяя обложка с фото девушки с телефоном и уведомлением, лаймовые акценты, белые карточки, статьи со ссылками на версии в Telegram, VK и клипах.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -36,14 +37,34 @@ button,input{font:inherit}
 .pill{background:var(--lime);color:var(--graph);border-radius:999px;padding:0 .35em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .cnt{display:inline-block;background:var(--blue);color:#fff;border-radius:999px;padding:2px 12px;font-size:.6em;vertical-align:middle}
 
-header{position:sticky;top:0;z-index:5;background:var(--blue);color:#fff}
-header .wrap{display:flex;align-items:center;gap:18px;min-height:64px}
+header{position:sticky;top:0;z-index:50;background:var(--blue);color:#fff}
+header .wrap{display:flex;align-items:center;gap:18px;min-height:64px;position:relative}
 .logo{font-family:Unbounded,sans-serif;font-weight:800;font-size:16px;text-transform:uppercase;text-decoration:none;flex:none;display:flex;align-items:center;gap:8px}
 .logo i{width:22px;height:22px;border-radius:7px;background:var(--lime);display:grid;place-items:center}
 .logo i:after{content:"";width:8px;height:8px;border-radius:50%;background:var(--blue)}
-nav{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;flex:1}
+nav{display:flex;gap:2px;flex:1}
 nav a{flex:none;text-decoration:none;padding:10px 12px;border-radius:999px;font-weight:600;font-size:14px}
 nav a:hover,nav a[aria-current]{background:rgba(255,255,255,.16)}
+.dd{display:flex}
+.ddb{display:inline-flex;align-items:center;gap:6px;background:none;border:0;color:inherit;font:inherit;font-weight:600;font-size:14px;padding:10px 12px;border-radius:999px;cursor:pointer}
+.ddb:hover,.ddb.on,.ddb[aria-expanded="true"]{background:rgba(255,255,255,.16)}
+.ddb svg{width:10px;height:10px;transition:transform .2s}.ddb[aria-expanded="true"] svg{transform:rotate(180deg)}
+.mega{position:absolute;left:max(16px,4vw);right:max(16px,4vw);top:calc(100% + 8px);display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:8px;padding:8px;background:var(--card);color:var(--ink);border-radius:22px;box-shadow:0 24px 60px rgba(10,10,40,.3)}
+.mega[hidden]{display:none}
+.mega h3{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin:0 0 8px;padding:0 12px}
+.mega .ms{padding:18px 12px}
+.mega .ms div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 8px}
+.mega a{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:12px;text-decoration:none;font-weight:600;font-size:15px;color:var(--ink)}
+.mega a:hover{background:var(--soft)}
+.mega a small{color:var(--mute);font-weight:500;font-size:13px}
+.mega .hot{background:var(--lsoft);border-radius:16px;padding:18px 12px}
+.mega .hot h3{color:var(--ink)}
+.mega .hot a{display:block;font-weight:600}
+.mega .hot a:hover{background:rgba(0,0,0,.05)}
+.mega .hot a small{display:block;margin-top:2px}
+.mega .all{margin-top:6px;color:var(--bl)}
+@media(max-width:760px){.dd{display:none}}
+
 .cta{flex:none;text-decoration:none;background:var(--lime);color:var(--graph);font-weight:700;font-size:14px;padding:11px 18px;border-radius:999px}
 @media(max-width:760px){header .wrap{min-height:56px;gap:8px}.cta{display:none}nav{justify-content:flex-end;overflow:visible}nav a[href="#home"]{display:none}nav a{padding:8px 12px;font-size:15px}}
 @media(max-width:350px){.logo{font-size:14px}nav a{padding:8px 9px;font-size:14px}}
@@ -264,9 +285,11 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
   <nav id="nav">
     <a href="#home">Главная</a>
     <a href="#routes">Маршруты</a>
+    <div class="dd"><button class="ddb" type="button" aria-expanded="false" aria-controls="mega">Разделы<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button></div>
     <a href="#m-templates">Шаблоны</a>
   </nav>
   <a class="cta" href="#routes">Начать обучение</a>
+  <div class="mega" id="mega" hidden></div>
 </div></header>
 
 <div id="app"><div class="wrap band"><h1>Вслух</h1><p>Загружаем материалы…</p></div></div>
@@ -7059,6 +7082,7 @@ function render(){
  else html=home();
  $('#app').innerHTML=html;
  document.querySelectorAll('nav a').forEach(a=>{const t=a.getAttribute('href').slice(1);const on=t===h||(t==='routes'&&h.startsWith('r-'));on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
+ {const b=$('.ddb');b&&b.classList.toggle('on',h.startsWith('s-'))}
  const q=$('#q'); if(q){q.value=st.q;drawHits()}
  drawTest();drawCalc();drawEr();
  if(h==='routes'){const r=$('#routes');r&&r.scrollIntoView()}
@@ -7074,12 +7098,20 @@ document.addEventListener('click',e=>{const hb=$('#hits');if(hb&&!e.target.close
 document.addEventListener('input',e=>{if(e.target.id==='q'){st.q=e.target.value;drawHits();snap()}
  if(e.target.id?.startsWith('e-')){st.er[e.target.id.slice(2)]=parseFloat(e.target.value.replace(',','.'))||0;$('#eout').innerHTML=erOut();snap()}
  if(e.target.id?.startsWith('c-')){st.calc[e.target.id.slice(2)]=parseFloat(e.target.value.replace(',','.'));$('#cout').innerHTML=calcOut();snap()}});
-addEventListener('hashchange',()=>{render();if(location.hash!=='#routes')scrollTo(0,0)});
+addEventListener('hashchange',()=>{megaOpen(false);render();if(location.hash!=='#routes')scrollTo(0,0)});
 
 const hot=window.claude?.hot;
 function snap(){hot?.snapshot?.(()=>st)}
 function start(d){if(d&&Array.isArray(d.ans))st={ans:d.ans,q:d.q||'',calc:{...CD,...(d.calc||{})},er:{...ED,...(d.er||{})}};render()}
 hot?.ready?hot.ready(start):start(hot?.data??{});
+const HOT=[['marking','Маркировка рекламы пошагово','ОРД, erid, пометка «Реклама»'],['is-ad','Что считается рекламой, а что нет','Где граница с обычным постом'],['levy','Сбор 3% с интернет-рекламы','Кто платит и как считать'],['registry','Реестр блогеров','Кому нужно регистрироваться'],['fines','Штрафы и разборы дел ФАС','Типичные нарушения и разборы']];
+function drawMega(){const m=$('#mega');if(!m)return;m.innerHTML=`<div class="ms"><h3>Все разделы</h3><div>${S.map(s=>`<a href="#s-${s.id}">${s.t}<small>${s.m.length}</small></a>`).join('')}</div></div><div class="hot"><h3>Актуально сейчас: реклама и закон</h3>${HOT.map(h=>`<a href="#m-${h[0]}">${h[1]}<small>${h[2]}</small></a>`).join('')}<a class="all" href="#s-law">Весь раздел «Закон и маркировка» →</a></div>`}
+function megaOpen(o){const m=$('#mega'),b=$('.ddb');if(!m||!b)return;m.hidden=!o;b.setAttribute('aria-expanded',o)}
+drawMega();
+document.addEventListener('click',e=>{if(e.target.closest('.ddb')){megaOpen($('#mega').hidden);return}if(!e.target.closest('#mega')||e.target.closest('a'))megaOpen(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#mega').hidden){megaOpen(false);$('.ddb').focus()}});
+document.addEventListener('focusin',e=>{if(e.target.id==='q')drawHits()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){const hb=$('#hits');if(hb)hb.hidden=true}});
 }
 </script>
 <script>
@@ -7088,8 +7120,7 @@ if(window.claude&&claude.use)claude.use("downloads").then(d=>{dl=d}).catch(()=>{
 document.addEventListener("click",e=>{const a=e.target.closest("a[download]");if(!a||!dl)return;e.preventDefault();
 const name=a.getAttribute("download")||a.getAttribute("href").split("/").pop();
 fetch(a.getAttribute("href")).then(r=>r.blob()).then(b=>dl.save({filename:name,data:b})).catch(err=>{if(err&&err.code&&err.code!=="declined")alert("Не удалось сохранить файл: "+(err.message||err.code))});});})();
-document.addEventListener('focusin',e=>{if(e.target.id==='q')drawHits()});
-document.addEventListener('keydown',e=>{if(e.key==='Escape'){const hb=$('#hits');if(hb)hb.hidden=true}});
+
 </script>
 </body>
 </html>
