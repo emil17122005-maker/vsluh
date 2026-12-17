@@ -9,6 +9,7 @@
 <meta property="og:description" content="Материалы по SMM от первого поста до стратегии: кейсы, шаблоны, маршруты обучения.">
 <meta property="og:type" content="website">
 <meta name="claude:search" content="Сайт-база знаний по SMM для российского рынка: 17 разделов от стратегии, бренда и контента до видео, рекламы и маркировки, чат-ботов, аналитики, практикума и карьеры. Читатель выбирает раздел или маршрут обучения, ищет материалы и проходит тест «Нужно ли маркировать». Ярко-синяя обложка с фото девушки с телефоном и уведомлением, лаймовые акценты, белые карточки, статьи со ссылками на версии в Telegram, VK и клипах.">
+<meta name="claude:search" content="Сайт-база знаний по SMM для российского рынка: 17 разделов от стратегии, бренда и контента до видео, рекламы и маркировки, чат-ботов, аналитики, практикума и карьеры. Читатель выбирает раздел или маршрут обучения, ищет материалы и проходит тест «Нужно ли маркировать». Ярко-синяя обложка с фото девушки с телефоном и уведомлением, лаймовые акценты, белые карточки, статьи со ссылками на версии в Telegram, VK и клипах.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -191,10 +192,12 @@ th{font-size:14px;color:var(--mute);font-weight:700;border-bottom:2px solid var(
 .steps li:before{content:counter(st);width:44px;height:44px;border-radius:50%;background:var(--lime);color:var(--graph);font-family:Unbounded,sans-serif;font-weight:800;display:grid;place-items:center}
 .steps b{display:block;margin-bottom:2px}
 
-.tpl{display:grid;gap:8px}
-.tpl div{border-radius:16px;padding:16px 18px;background:var(--soft)}
-.tpl b{display:block;font-weight:800;margin-bottom:2px}
-.tpl span{color:var(--mute);font-size:15px}
+.tpl{display:grid;margin:14px 0;border-top:1px solid var(--line)}
+.tpl div{display:grid;grid-template-columns:minmax(0,34%) minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.tpl b{font-weight:700}
+.tpl span{color:var(--mute)}
+@media(max-width:560px){.tpl div{grid-template-columns:minmax(0,1fr);gap:2px;padding:11px 0}}
+.more{display:inline-flex;align-items:center;gap:6px;padding:10px 16px;border-radius:999px;background:var(--lsoft);color:var(--ink);font-weight:700;font-size:15px;text-decoration:none;border:1.5px solid transparent}.more:hover{border-color:var(--bl)}
 
 footer{background:var(--graph);color:#c9c9d6;font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;padding-block:32px}
@@ -1414,8 +1417,6 @@ body:`
 <div class="dl"><a href="files/brief.xlsx" download><b>Бриф на SMM</b><i aria-hidden="true">↓</i></a><a href="files/content-plan.xlsx" download><b>Контент-план</b><i aria-hidden="true">↓</i></a><a href="files/mediaplan.xlsx" download><b>Медиаплан</b><i aria-hidden="true">↓</i></a><a href="files/report.xlsx" download><b>Ежемесячный отчёт</b><i aria-hidden="true">↓</i></a><a href="files/tz-designer.xlsx" download><b>ТЗ дизайнеру</b><i aria-hidden="true">↓</i></a><a href="files/tz-video.xlsx" download><b>ТЗ на съёмку видео</b><i aria-hidden="true">↓</i></a><a href="files/tz-blogger.xlsx" download><b>ТЗ блогеру</b><i aria-hidden="true">↓</i></a></div>
 
 <h2>Бриф на SMM</h2>
-<p><a href="files/brief.xlsx" download>Скачать бриф в Excel →</a></p>
-<p>Подробно — «<a href="#m-brief">Бриф</a>».</p>
 <div class="tpl">${[
 ['О компании','Чем занимается, продукт, цены, география, отличие от конкурентов'],
 ['Цель','Бизнес-задача и срок: что должно измениться'],
@@ -1427,28 +1428,25 @@ body:`
 ['Материалы','Фирменный стиль, фото, доступы'],
 ['KPI','По каким цифрам оцениваем результат']
 ].map(x=>`<div><b>${x[0]}</b><span>${x[1]}</span></div>`).join('')}</div>
+<p><a class="more" href="#m-brief">Разобрать тему подробнее →</a></p>
 
 <h2>Контент-план</h2>
-<p><a href="files/content-plan.xlsx" download>Скачать контент-план в Excel →</a></p>
-<p>Подробно — «<a href="#m-content-plan">Контент-план</a>».</p>
 <div class="scroll"><table>
 <thead><tr><th>Дата</th><th>Площадка</th><th>Рубрика</th><th>Задача</th><th>Формат</th><th>Тема</th><th>Текст</th><th>Визуал</th><th>Статус</th><th>Ссылка</th></tr></thead>
 <tbody><tr><td>03.03</td><td>VK</td><td>48 часов</td><td>Продажа</td><td>Клип</td><td>Торт с единорогом</td><td>ссылка</td><td>ссылка</td><td>На согласовании</td><td>—</td></tr></tbody>
 </table></div>
 <p><small>Статусы: идея → в работе → на согласовании → готово → опубликовано.</small></p>
+<p><a class="more" href="#m-content-plan">Разобрать тему подробнее →</a></p>
 
 <h2>Медиаплан</h2>
-<p><a href="files/mediaplan.xlsx" download>Скачать медиаплан в Excel →</a></p>
-<p>Подробно — «<a href="#m-mediaplan">Медиаплан</a>».</p>
 <div class="scroll"><table>
 <thead><tr><th>Канал</th><th>Аудитория</th><th>Формат</th><th>Период</th><th>Бюджет</th><th>Показы</th><th>CTR</th><th>Клики</th><th>CR</th><th>Заявки</th><th>CPL</th></tr></thead>
 <tbody><tr><td>VK Реклама</td><td>Мамы 28–40, район</td><td>Клип</td><td>1–31.03</td><td>20 000 ₽</td><td>100 000</td><td>0,8%</td><td>800</td><td>5%</td><td>40</td><td>500 ₽</td></tr></tbody>
 </table></div>
 <p><small>Цифры условные.</small></p>
+<p><a class="more" href="#m-mediaplan">Разобрать тему подробнее →</a></p>
 
 <h2>Ежемесячный отчёт</h2>
-<p><a href="files/report.xlsx" download>Скачать отчёт в Excel →</a></p>
-<p>Подробно — «<a href="#m-report">Как составить отчёт</a>».</p>
 <div class="tpl">${[
 ['Главное','3–5 строк: цель, ключевые цифры, вывод'],
 ['KPI','План, факт, прошлый месяц, выполнение'],
@@ -1458,9 +1456,9 @@ body:`
 ['Детали','Охват, вовлечение, аудитория по площадкам'],
 ['План','Изменения на следующий месяц и что нужно от клиента']
 ].map(x=>`<div><b>${x[0]}</b><span>${x[1]}</span></div>`).join('')}</div>
+<p><a class="more" href="#m-report">Разобрать тему подробнее →</a></p>
 
 <h2>ТЗ дизайнеру</h2>
-<p><a href="files/tz-designer.xlsx" download>Скачать ТЗ в Excel →</a></p>
 <div class="tpl">${[
 ['Задача','Что нужно и зачем: обложка клипа, карусель, баннер'],
 ['Площадка и размер','Например, VK, 1080×1350'],
@@ -1474,7 +1472,6 @@ body:`
 ].map(x=>`<div><b>${x[0]}</b><span>${x[1]}</span></div>`).join('')}</div>
 
 <h2>ТЗ видеографу или на съёмку</h2>
-<p><a href="files/tz-video.xlsx" download>Скачать ТЗ в Excel →</a></p>
 <div class="tpl">${[
 ['Цель ролика','Что зритель должен понять и сделать'],
 ['Формат','Вертикальный клип, длительность'],
@@ -1486,8 +1483,8 @@ body:`
 ].map(x=>`<div><b>${x[0]}</b><span>${x[1]}</span></div>`).join('')}</div>
 
 <h2>ТЗ блогеру</h2>
-<p><a href="files/tz-blogger.xlsx" download>Скачать ТЗ в Excel →</a></p>
-<p>Отдельный подробный шаблон — «<a href="#m-brief-blogger">ТЗ блогеру</a>».</p>`},
+<p>Цели, формат, сроки, обязательные элементы и маркировка — в отдельном материале.</p>
+<p><a class="more" href="#m-brief-blogger">Разобрать тему подробнее →</a></p>`},
 
 'pre-publish':{sec:'tools',t:'Чек-лист перед публикацией',lvl:'b',time:'4 мин',upd:'16 декабря 2026',
 lead:'Шпаргалка: что проверить за 5 минут до нажатия «Опубликовать», чтобы не исправлять ошибки на глазах у аудитории.',
