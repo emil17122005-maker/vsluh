@@ -51,6 +51,10 @@ nav a:hover,nav a[aria-current]{background:rgba(255,255,255,.16)}
 .hero .txt{padding-bottom:clamp(28px,4vw,56px);container-type:inline-size}
 .lead{font-size:clamp(16px,1.5vw,18px);color:#dcdcff;max-width:32em}
 .search{margin-top:24px;max-width:520px}
+.hcta{display:none}
+@media(max-width:760px){.hcta{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:22px;min-height:56px;padding:0 22px;border-radius:999px;background:var(--lime);color:var(--graph);text-decoration:none;font-weight:800;font-size:17px;box-shadow:0 8px 24px rgba(0,0,0,.18)}.hcta span{font-weight:600;font-size:14px;opacity:.75}.hcta:active{transform:scale(.98)}.search{margin-top:14px}}
+@media(max-width:760px){.hcta{white-space:nowrap}.hcta em{font-style:normal}}
+@media(max-width:380px){.hcta em{display:none}.hcta span{font-size:20px;opacity:1}}
 .search input{width:100%;height:54px;border-radius:999px;border:0;padding:0 22px;font-size:16px;background:#fff;color:#15151c}
 .hits{margin-top:10px;max-width:520px;background:#fff;color:#15151c;border-radius:20px;overflow:hidden}
 .hits a{display:block;padding:12px 20px;text-decoration:none;border-top:1px solid #e4e4ec}
@@ -6918,6 +6922,7 @@ function home(){
   <div class="txt">
    <h1>SMM для российского <span class="pill">рынка</span></h1>
    <p class="lead">От первого поста до стратегии: контент, видео, реклама и маркировка, чат-боты, аналитика и разборы кейсов. К каждому тексту — версии в Telegram, VK, MAX и клипах.</p>
+   <a class="hcta" href="#routes">Начать обучение<span><em>Выбрать маршрут </em>→</span></a>
    <div class="search"><input id="q" type="search" placeholder="Найти: erid, контент-план…" aria-label="Поиск по материалам" autocomplete="off"></div>
    <div id="hits"></div>
    <div class="chips"><a href="#m-is-ad">Что считается рекламой</a><a href="#m-marking">Маркировка пошагово</a><a href="#m-audience">Анализ ЦА</a><a href="#m-competitors">Анализ конкурентов</a></div>
