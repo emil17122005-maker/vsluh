@@ -13,6 +13,7 @@
 <meta name="claude:search" content="Сайт-база знаний по SMM для российского рынка: 17 разделов от стратегии, бренда и контента до видео, рекламы и маркировки, чат-ботов, аналитики, практикума и карьеры. Читатель выбирает раздел или маршрут обучения, ищет материалы и проходит тест «Нужно ли маркировать». Ярко-синяя обложка с фото девушки с телефоном и уведомлением, лаймовые акценты, белые карточки, статьи со ссылками на версии в Telegram, VK и клипах.">
 <meta name="claude:search" content="Сайт-база знаний по SMM для российского рынка: 17 разделов от стратегии, бренда и контента до видео, рекламы и маркировки, чат-ботов, аналитики, практикума и карьеры. Читатель выбирает раздел или маршрут обучения, ищет материалы и проходит тест «Нужно ли маркировать». Ярко-синяя обложка с фото девушки с телефоном и уведомлением, лаймовые акценты, белые карточки, статьи со ссылками на версии в Telegram, VK и клипах.">
 <meta name="claude:search" content="Сайт-база знаний по SMM для российского рынка: 17 разделов от стратегии, бренда и контента до видео, рекламы и маркировки, чат-ботов, аналитики, практикума и карьеры. Читатель выбирает раздел или маршрут обучения, ищет материалы и проходит тест «Нужно ли маркировать». Ярко-синяя обложка с фото девушки с телефоном и уведомлением, лаймовые акценты, белые карточки, статьи со ссылками на версии в Telegram, VK и клипах.">
+<meta name="claude:search" content="Сайт-база знаний по SMM для российского рынка: 17 разделов от стратегии, бренда и контента до видео, рекламы и маркировки, чат-ботов, аналитики, практикума и карьеры. Читатель выбирает раздел или маршрут обучения, ищет материалы и проходит тест «Нужно ли маркировать». Ярко-синяя обложка с фото девушки с телефоном и уведомлением, лаймовые акценты, белые карточки, статьи со ссылками на версии в Telegram, VK и клипах.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -46,49 +47,39 @@ header .wrap{display:flex;align-items:center;gap:18px;min-height:64px;position:r
 nav{display:flex;gap:2px;flex:1}
 nav a{flex:none;text-decoration:none;padding:10px 12px;border-radius:999px;font-weight:600;font-size:14px}
 nav a:hover,nav a[aria-current]{background:rgba(255,255,255,.16)}
-.dd{display:flex}
+.dd{display:flex;position:relative}
 .ddb{display:inline-flex;align-items:center;gap:6px;background:none;border:0;color:inherit;font:inherit;font-weight:600;font-size:14px;padding:10px 12px;border-radius:999px;cursor:pointer}
 .ddb:hover,.ddb.on,.ddb[aria-expanded="true"]{background:rgba(255,255,255,.16)}
 .ddb svg{width:10px;height:10px;transition:transform .2s}.ddb[aria-expanded="true"] svg{transform:rotate(180deg)}
-.mega{position:absolute;left:max(16px,4vw);right:max(16px,4vw);top:calc(100% + 8px);display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:8px;padding:8px;background:var(--card);color:var(--ink);border-radius:22px;box-shadow:0 24px 60px rgba(10,10,40,.3)}
-.mega[hidden]{display:none}
-.mega h3{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin:0 0 8px;padding:0 12px}
-.mega .ms{padding:18px 12px}
-.mega .ms div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 8px}
-.mega a{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:12px;text-decoration:none;font-weight:600;font-size:15px;color:var(--ink)}
-.mega a:hover{background:var(--soft)}
-.mega a small{color:var(--mute);font-weight:500;font-size:13px}
-.mega .hot{background:var(--lsoft);border-radius:16px;padding:18px 12px}
-.mega .hot h3{color:var(--ink)}
-.mega .hot a{display:block;font-weight:600}
-.mega .hot a:hover{background:rgba(0,0,0,.05)}
-.mega .hot a small{display:block;margin-top:2px}
-.mega .all{margin-top:6px;color:var(--bl)}
-@media(max-width:760px){.dd{display:none}}
+.ddp{position:absolute;left:0;top:calc(100% + 10px);min-width:300px;padding:8px;background:var(--card);color:var(--ink);border-radius:18px;box-shadow:0 20px 50px rgba(10,10,40,.28)}
+.ddp[hidden]{display:none}
+.ddp.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:480px}
+.ddp a{display:block;padding:10px 14px;border-radius:12px;text-decoration:none;font-weight:600;font-size:15px;color:var(--ink)}
+.ddp a:hover{background:var(--soft)}
+.ddp a[aria-current]{color:var(--bl)}
+.ddp .all{color:var(--bl);border-top:1px solid var(--line);border-radius:0 0 12px 12px;margin-top:4px}
 .burger{display:none}
 .mnav[hidden]{display:none}
 @media(max-width:760px){
-nav{display:none}
+.dd,nav{display:none}
 .burger{display:flex;flex-direction:column;justify-content:center;gap:5px;margin-left:auto;width:44px;height:44px;padding:0 11px;border:0;border-radius:12px;background:rgba(255,255,255,.14);cursor:pointer}
 .burger i{display:block;height:2px;border-radius:2px;background:#fff;transition:transform .2s,opacity .2s}
 .burger[aria-expanded="true"] i:nth-child(1){transform:translateY(7px) rotate(45deg)}
 .burger[aria-expanded="true"] i:nth-child(2){opacity:0}
 .burger[aria-expanded="true"] i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
-.mnav{position:fixed;left:0;right:0;top:56px;bottom:0;overflow-y:auto;overscroll-behavior:contain;background:var(--bg);color:var(--ink);padding:16px max(16px,4vw) 32px;z-index:49}
-.mnav .mm{display:grid;gap:4px;margin-bottom:14px}
-.mnav .mm a{display:flex;align-items:center;justify-content:space-between;min-height:52px;padding:0 16px;border-radius:14px;background:var(--card);text-decoration:none;font-weight:700;font-size:17px;color:var(--ink)}
-.mnav .mm a[aria-current]{box-shadow:inset 0 0 0 2px var(--bl)}
-.mnav .go{display:flex;align-items:center;justify-content:center;min-height:56px;border-radius:999px;background:var(--lime);color:var(--graph);font-weight:800;font-size:17px;text-decoration:none;margin-bottom:22px}
-.mnav h3{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin:0 0 8px 4px}
-.mnav .ms{display:grid;background:var(--card);border-radius:16px;padding:4px 0;margin-bottom:18px}
-.mnav .ms a{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px;padding:0 16px;text-decoration:none;color:var(--ink);font-weight:600;font-size:16px;border-top:1px solid var(--line)}
-.mnav .ms a:first-child{border-top:0}.mnav .ms a[aria-current]{color:var(--bl);font-weight:800}
-.mnav .ms small{color:var(--mute);font-weight:500;font-size:14px}
-.mnav .hot{background:var(--lsoft);border-radius:16px;padding:16px 12px 10px}
-.mnav .hot h3{color:var(--ink);margin-left:4px}
-.mnav .hot a{display:block;padding:10px 4px;text-decoration:none;color:var(--ink);font-weight:600;font-size:16px}
-.mnav .hot a small{display:block;color:var(--mute);font-weight:500;font-size:14px;margin-top:2px}
-.mnav .hot .all{color:var(--bl)}
+.mnav{position:fixed;left:0;right:0;top:56px;bottom:0;overflow-y:auto;overscroll-behavior:contain;background:var(--card);color:var(--ink);padding:24px max(20px,5vw) 0;z-index:49;display:flex;flex-direction:column}
+.mnav .mt{font-family:Unbounded,sans-serif;font-weight:800;font-size:34px;text-transform:uppercase;margin:0 0 14px}
+.mnav .ml>a,.mnav summary{display:flex;align-items:center;justify-content:space-between;min-height:52px;font-size:21px;font-weight:600;color:var(--ink);text-decoration:none;list-style:none;cursor:pointer}
+.mnav summary::-webkit-details-marker{display:none}
+.mnav .ml>a[aria-current]{color:var(--bl)}
+.mnav summary svg{width:16px;height:16px;color:var(--mute);transition:transform .2s}
+.mnav details[open] summary svg{transform:rotate(180deg)}
+.mnav details div{display:grid;padding:0 0 10px 2px}
+.mnav details div a{padding:9px 0;font-size:17px;color:var(--mute);text-decoration:none}
+.mnav details div a[aria-current]{color:var(--bl);font-weight:700}
+.mnav details div .all{color:var(--bl);font-weight:600}
+.mnav .go{position:sticky;bottom:0;margin:auto calc(-1 * max(20px,5vw)) 0;padding:16px max(20px,5vw) calc(16px + env(safe-area-inset-bottom));background:var(--card)}
+.mnav .go a{display:flex;align-items:center;justify-content:center;min-height:56px;border-radius:999px;background:var(--lime);color:var(--graph);font-weight:800;font-size:17px;text-decoration:none}
 body.lock{overflow:hidden}
 }
 
@@ -313,12 +304,12 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
   <nav id="nav">
     <a href="#home">Главная</a>
     <a href="#routes">Маршруты</a>
-    <div class="dd"><button class="ddb" type="button" aria-expanded="false" aria-controls="mega">Разделы<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button></div>
+    <div class="dd"><button class="ddb" type="button" aria-expanded="false" aria-controls="dd-sec">Разделы<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button><div class="ddp two" id="dd-sec" hidden></div></div>
+    <div class="dd"><button class="ddb" type="button" aria-expanded="false" aria-controls="dd-hot">Актуально<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button><div class="ddp" id="dd-hot" hidden></div></div>
     <a href="#m-templates">Шаблоны</a>
   </nav>
   <a class="cta" href="#routes">Начать обучение</a>
   <button class="burger" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Открыть меню"><i></i><i></i><i></i></button>
-  <div class="mega" id="mega" hidden></div>
 </div></header>
 <div class="mnav" id="mnav" hidden></div>
 
@@ -7135,13 +7126,13 @@ function snap(){hot?.snapshot?.(()=>st)}
 function start(d){if(d&&Array.isArray(d.ans))st={ans:d.ans,q:d.q||'',calc:{...CD,...(d.calc||{})},er:{...ED,...(d.er||{})}};render()}
 hot?.ready?hot.ready(start):start(hot?.data??{});
 const HOT=[['marking','Маркировка рекламы пошагово','ОРД, erid, пометка «Реклама»'],['is-ad','Что считается рекламой, а что нет','Где граница с обычным постом'],['levy','Сбор 3% с интернет-рекламы','Кто платит и как считать'],['registry','Реестр блогеров','Кому нужно регистрироваться'],['fines','Штрафы и разборы дел ФАС','Типичные нарушения и разборы']];
-function drawMega(){const m=$('#mega');if(!m)return;m.innerHTML=`<div class="ms"><h3>Все разделы</h3><div>${S.map(s=>`<a href="#s-${s.id}">${s.t}<small>${s.m.length}</small></a>`).join('')}</div></div><div class="hot"><h3>Актуально сейчас: реклама и закон</h3>${HOT.map(h=>`<a href="#m-${h[0]}">${h[1]}<small>${h[2]}</small></a>`).join('')}<a class="all" href="#s-law">Весь раздел «Закон и маркировка» →</a></div>`}
-function megaOpen(o){const m=$('#mega'),b=$('.ddb');if(!m||!b)return;m.hidden=!o;b.setAttribute('aria-expanded',o)}
+function drawMega(){const ds=$('#dd-sec'),dh=$('#dd-hot');if(!ds)return;ds.innerHTML=S.map(s=>`<a href="#s-${s.id}">${s.t}</a>`).join('');dh.innerHTML=HOT.map(h=>`<a href="#m-${h[0]}">${h[1]}</a>`).join('')+`<a class="all" href="#s-law">Весь раздел «Закон и маркировка» →</a>`}
+function megaOpen(id){document.querySelectorAll('.ddb').forEach(b=>{const p=document.getElementById(b.getAttribute('aria-controls'));const o=b.getAttribute('aria-controls')===id;p.hidden=!o;b.setAttribute('aria-expanded',o)})}
 drawMega();
-document.addEventListener('click',e=>{if(e.target.closest('.ddb')){megaOpen($('#mega').hidden);return}if(!e.target.closest('#mega')||e.target.closest('a'))megaOpen(false)});
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#mega').hidden){megaOpen(false);$('.ddb').focus()}});
-function drawMnav(){const m=$('#mnav');if(!m)return;const h=location.hash.slice(1)||'home';const cur=t=>t===h||(t==='routes'&&h.startsWith('r-'))?' aria-current="page"':'';
-m.innerHTML=`<div class="mm"><a href="#home"${cur('home')}>Главная<span aria-hidden="true">→</span></a><a href="#routes"${cur('routes')}>Маршруты<span aria-hidden="true">→</span></a><a href="#m-templates"${cur('m-templates')}>Шаблоны<span aria-hidden="true">→</span></a></div><a class="go" href="#routes">Начать обучение</a><h3>Все разделы</h3><div class="ms">${S.map(s=>`<a href="#s-${s.id}"${cur('s-'+s.id)}>${s.t}<small>${s.m.length}</small></a>`).join('')}</div><div class="hot"><h3>Актуально сейчас: реклама и закон</h3>${HOT.map(x=>`<a href="#m-${x[0]}">${x[1]}<small>${x[2]}</small></a>`).join('')}<a class="all" href="#s-law">Весь раздел «Закон и маркировка» →</a></div>`}
+document.addEventListener('click',e=>{const b=e.target.closest('.ddb');if(b){megaOpen(b.getAttribute('aria-expanded')==='true'?false:b.getAttribute('aria-controls'));return}if(!e.target.closest('.ddp')||e.target.closest('a'))megaOpen(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){const b=document.querySelector('.ddb[aria-expanded="true"]');if(b){megaOpen(false);b.focus()}}});
+function drawMnav(){const m=$('#mnav');if(!m)return;const h=location.hash.slice(1)||'home';const cur=t=>t===h||(t==='routes'&&h.startsWith('r-'))?' aria-current="page"':'';const ch=`<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>`;
+m.innerHTML=`<p class="mt">Меню</p><div class="ml"><a href="#home"${cur('home')}>Главная</a><a href="#routes"${cur('routes')}>Маршруты</a><details${h.startsWith('s-')?' open':''}><summary>Разделы${ch}</summary><div>${S.map(s=>`<a href="#s-${s.id}"${cur('s-'+s.id)}>${s.t}</a>`).join('')}</div></details><details><summary>Актуально${ch}</summary><div>${HOT.map(x=>`<a href="#m-${x[0]}"${cur('m-'+x[0])}>${x[1]}</a>`).join('')}<a class="all" href="#s-law">Весь раздел «Закон и маркировка» →</a></div></details><a href="#m-templates"${cur('m-templates')}>Шаблоны</a></div><div class="go"><a href="#routes">Начать обучение</a></div>`}
 function mnavOpen(o){const m=$('#mnav'),b=$('.burger');if(!m||!b)return;if(o)drawMnav();m.hidden=!o;b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Закрыть меню':'Открыть меню');document.body.classList.toggle('lock',o);if(o)m.scrollTop=0}
 document.addEventListener('click',e=>{if(e.target.closest('.burger')){mnavOpen($('#mnav').hidden);return}if(e.target.closest('#mnav a'))mnavOpen(false)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#mnav').hidden){mnavOpen(false);$('.burger').focus()}});
