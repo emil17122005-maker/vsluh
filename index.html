@@ -12,6 +12,7 @@
 <meta name="claude:search" content="Сайт-база знаний по SMM для российского рынка: 17 разделов от стратегии, бренда и контента до видео, рекламы и маркировки, чат-ботов, аналитики, практикума и карьеры. Читатель выбирает раздел или маршрут обучения, ищет материалы и проходит тест «Нужно ли маркировать». Ярко-синяя обложка с фото девушки с телефоном и уведомлением, лаймовые акценты, белые карточки, статьи со ссылками на версии в Telegram, VK и клипах.">
 <meta name="claude:search" content="Сайт-база знаний по SMM для российского рынка: 17 разделов от стратегии, бренда и контента до видео, рекламы и маркировки, чат-ботов, аналитики, практикума и карьеры. Читатель выбирает раздел или маршрут обучения, ищет материалы и проходит тест «Нужно ли маркировать». Ярко-синяя обложка с фото девушки с телефоном и уведомлением, лаймовые акценты, белые карточки, статьи со ссылками на версии в Telegram, VK и клипах.">
 <meta name="claude:search" content="Сайт-база знаний по SMM для российского рынка: 17 разделов от стратегии, бренда и контента до видео, рекламы и маркировки, чат-ботов, аналитики, практикума и карьеры. Читатель выбирает раздел или маршрут обучения, ищет материалы и проходит тест «Нужно ли маркировать». Ярко-синяя обложка с фото девушки с телефоном и уведомлением, лаймовые акценты, белые карточки, статьи со ссылками на версии в Telegram, VK и клипах.">
+<meta name="claude:search" content="Сайт-база знаний по SMM для российского рынка: 17 разделов от стратегии, бренда и контента до видео, рекламы и маркировки, чат-ботов, аналитики, практикума и карьеры. Читатель выбирает раздел или маршрут обучения, ищет материалы и проходит тест «Нужно ли маркировать». Ярко-синяя обложка с фото девушки с телефоном и уведомлением, лаймовые акценты, белые карточки, статьи со ссылками на версии в Telegram, VK и клипах.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -64,6 +65,33 @@ nav a:hover,nav a[aria-current]{background:rgba(255,255,255,.16)}
 .mega .hot a small{display:block;margin-top:2px}
 .mega .all{margin-top:6px;color:var(--bl)}
 @media(max-width:760px){.dd{display:none}}
+.burger{display:none}
+.mnav[hidden]{display:none}
+@media(max-width:760px){
+nav{display:none}
+.burger{display:flex;flex-direction:column;justify-content:center;gap:5px;margin-left:auto;width:44px;height:44px;padding:0 11px;border:0;border-radius:12px;background:rgba(255,255,255,.14);cursor:pointer}
+.burger i{display:block;height:2px;border-radius:2px;background:#fff;transition:transform .2s,opacity .2s}
+.burger[aria-expanded="true"] i:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] i:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mnav{position:fixed;left:0;right:0;top:56px;bottom:0;overflow-y:auto;overscroll-behavior:contain;background:var(--bg);color:var(--ink);padding:16px max(16px,4vw) 32px;z-index:49}
+.mnav .mm{display:grid;gap:4px;margin-bottom:14px}
+.mnav .mm a{display:flex;align-items:center;justify-content:space-between;min-height:52px;padding:0 16px;border-radius:14px;background:var(--card);text-decoration:none;font-weight:700;font-size:17px;color:var(--ink)}
+.mnav .mm a[aria-current]{box-shadow:inset 0 0 0 2px var(--bl)}
+.mnav .go{display:flex;align-items:center;justify-content:center;min-height:56px;border-radius:999px;background:var(--lime);color:var(--graph);font-weight:800;font-size:17px;text-decoration:none;margin-bottom:22px}
+.mnav h3{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin:0 0 8px 4px}
+.mnav .ms{display:grid;background:var(--card);border-radius:16px;padding:4px 0;margin-bottom:18px}
+.mnav .ms a{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px;padding:0 16px;text-decoration:none;color:var(--ink);font-weight:600;font-size:16px;border-top:1px solid var(--line)}
+.mnav .ms a:first-child{border-top:0}.mnav .ms a[aria-current]{color:var(--bl);font-weight:800}
+.mnav .ms small{color:var(--mute);font-weight:500;font-size:14px}
+.mnav .hot{background:var(--lsoft);border-radius:16px;padding:16px 12px 10px}
+.mnav .hot h3{color:var(--ink);margin-left:4px}
+.mnav .hot a{display:block;padding:10px 4px;text-decoration:none;color:var(--ink);font-weight:600;font-size:16px}
+.mnav .hot a small{display:block;color:var(--mute);font-weight:500;font-size:14px;margin-top:2px}
+.mnav .hot .all{color:var(--bl)}
+body.lock{overflow:hidden}
+}
+
 
 .cta{flex:none;text-decoration:none;background:var(--lime);color:var(--graph);font-weight:700;font-size:14px;padding:11px 18px;border-radius:999px}
 @media(max-width:760px){header .wrap{min-height:56px;gap:8px}.cta{display:none}nav{justify-content:flex-end;overflow:visible}nav a[href="#home"]{display:none}nav a{padding:8px 12px;font-size:15px}}
@@ -289,8 +317,10 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
     <a href="#m-templates">Шаблоны</a>
   </nav>
   <a class="cta" href="#routes">Начать обучение</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Открыть меню"><i></i><i></i><i></i></button>
   <div class="mega" id="mega" hidden></div>
 </div></header>
+<div class="mnav" id="mnav" hidden></div>
 
 <div id="app"><div class="wrap band"><h1>Вслух</h1><p>Загружаем материалы…</p></div></div>
 
@@ -7098,7 +7128,7 @@ document.addEventListener('click',e=>{const hb=$('#hits');if(hb&&!e.target.close
 document.addEventListener('input',e=>{if(e.target.id==='q'){st.q=e.target.value;drawHits();snap()}
  if(e.target.id?.startsWith('e-')){st.er[e.target.id.slice(2)]=parseFloat(e.target.value.replace(',','.'))||0;$('#eout').innerHTML=erOut();snap()}
  if(e.target.id?.startsWith('c-')){st.calc[e.target.id.slice(2)]=parseFloat(e.target.value.replace(',','.'));$('#cout').innerHTML=calcOut();snap()}});
-addEventListener('hashchange',()=>{megaOpen(false);render();if(location.hash!=='#routes')scrollTo(0,0)});
+addEventListener('hashchange',()=>{megaOpen(false);mnavOpen(false);render();if(location.hash!=='#routes')scrollTo(0,0)});
 
 const hot=window.claude?.hot;
 function snap(){hot?.snapshot?.(()=>st)}
@@ -7110,6 +7140,12 @@ function megaOpen(o){const m=$('#mega'),b=$('.ddb');if(!m||!b)return;m.hidden=!o
 drawMega();
 document.addEventListener('click',e=>{if(e.target.closest('.ddb')){megaOpen($('#mega').hidden);return}if(!e.target.closest('#mega')||e.target.closest('a'))megaOpen(false)});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#mega').hidden){megaOpen(false);$('.ddb').focus()}});
+function drawMnav(){const m=$('#mnav');if(!m)return;const h=location.hash.slice(1)||'home';const cur=t=>t===h||(t==='routes'&&h.startsWith('r-'))?' aria-current="page"':'';
+m.innerHTML=`<div class="mm"><a href="#home"${cur('home')}>Главная<span aria-hidden="true">→</span></a><a href="#routes"${cur('routes')}>Маршруты<span aria-hidden="true">→</span></a><a href="#m-templates"${cur('m-templates')}>Шаблоны<span aria-hidden="true">→</span></a></div><a class="go" href="#routes">Начать обучение</a><h3>Все разделы</h3><div class="ms">${S.map(s=>`<a href="#s-${s.id}"${cur('s-'+s.id)}>${s.t}<small>${s.m.length}</small></a>`).join('')}</div><div class="hot"><h3>Актуально сейчас: реклама и закон</h3>${HOT.map(x=>`<a href="#m-${x[0]}">${x[1]}<small>${x[2]}</small></a>`).join('')}<a class="all" href="#s-law">Весь раздел «Закон и маркировка» →</a></div>`}
+function mnavOpen(o){const m=$('#mnav'),b=$('.burger');if(!m||!b)return;if(o)drawMnav();m.hidden=!o;b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Закрыть меню':'Открыть меню');document.body.classList.toggle('lock',o);if(o)m.scrollTop=0}
+document.addEventListener('click',e=>{if(e.target.closest('.burger')){mnavOpen($('#mnav').hidden);return}if(e.target.closest('#mnav a'))mnavOpen(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#mnav').hidden){mnavOpen(false);$('.burger').focus()}});
+matchMedia('(min-width:761px)').addEventListener('change',e=>{if(e.matches)mnavOpen(false)});
 document.addEventListener('focusin',e=>{if(e.target.id==='q')drawHits()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){const hb=$('#hits');if(hb)hb.hidden=true}});
 }
