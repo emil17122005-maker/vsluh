@@ -43,7 +43,8 @@ nav{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;flex:1}
 nav a{flex:none;text-decoration:none;padding:10px 12px;border-radius:999px;font-weight:600;font-size:14px}
 nav a:hover,nav a[aria-current]{background:rgba(255,255,255,.16)}
 .cta{flex:none;text-decoration:none;background:var(--lime);color:var(--graph);font-weight:700;font-size:14px;padding:11px 18px;border-radius:999px}
-@media(max-width:760px){header .wrap{flex-wrap:wrap;gap:0 12px;padding-block:8px}nav{order:3;width:100%;flex:none}.cta{margin-left:auto;padding:9px 14px}}
+@media(max-width:760px){header .wrap{min-height:56px;gap:8px}.cta{display:none}nav{justify-content:flex-end;overflow:visible}nav a[href="#home"]{display:none}nav a{padding:8px 12px;font-size:15px}}
+@media(max-width:350px){.logo{font-size:14px}nav a{padding:8px 9px;font-size:14px}}
 
 .hero{background:var(--blue);color:#fff;overflow:hidden}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:end;padding-top:clamp(28px,4vw,56px)}
@@ -6917,7 +6918,7 @@ function home(){
   <div class="txt">
    <h1>SMM для российского <span class="pill">рынка</span></h1>
    <p class="lead">От первого поста до стратегии: контент, видео, реклама и маркировка, чат-боты, аналитика и разборы кейсов. К каждому тексту — версии в Telegram, VK, MAX и клипах.</p>
-   <div class="search"><input id="q" type="search" placeholder="Найти: erid, контент-план, ТЗ…" aria-label="Поиск по материалам" autocomplete="off"></div>
+   <div class="search"><input id="q" type="search" placeholder="Найти: erid, контент-план…" aria-label="Поиск по материалам" autocomplete="off"></div>
    <div id="hits"></div>
    <div class="chips"><a href="#m-is-ad">Что считается рекламой</a><a href="#m-marking">Маркировка пошагово</a><a href="#m-audience">Анализ ЦА</a><a href="#m-competitors">Анализ конкурентов</a></div>
   </div>
